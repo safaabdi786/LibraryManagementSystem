@@ -1,0 +1,2 @@
+import { Link } from 'react-router-dom'
+export default function NotFoundPage() { return <div className="flex min-h-screen items-center justify-center bg-slate-950 p-6 text-center text-white"><div><p className="text-8xl font-black text-indigo-500">404</p><h1 className="mt-4 text-3xl font-bold">Page not found</h1><p className="mt-2 text-slate-400">The requested page does not exist.</p><Link className="btn-primary mt-6" to="/dashboard">Return to Dashboard</Link></div></div> }

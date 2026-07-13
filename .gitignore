@@ -1,0 +1,22 @@
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+
+# Backend
+**/bin/
+**/obj/
+**/.vs/
+*.user
+*.suo
+backend/LibraryManagementSystem.Api/wwwroot/uploads/books/*
+!backend/LibraryManagementSystem.Api/wwwroot/uploads/books/.gitkeep
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Secrets
+appsettings.Local.json
